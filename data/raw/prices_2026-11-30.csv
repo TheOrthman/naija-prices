@@ -1,0 +1,121 @@
+date,city,market,product,price,unit,source
+2026-11-30,Lagos,Mile 12,tomato round,62634,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,tomato round,63420,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,tomato round,64582,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,tomato round,64638,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,tomato round,73267,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,tomato round,70383,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,tomato round,74282,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,tomato round,68441,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,tomato round,66632,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,tomato round,70393,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,tomato oval,39463,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,tomato oval,39846,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,tomato oval,39744,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,tomato oval,40000,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,tomato oval,45212,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,tomato oval,44189,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,tomato oval,43702,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,tomato oval,43163,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,tomato oval,42698,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,tomato oval,40820,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,garri white,25109,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,garri white,25197,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,garri white,24114,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,garri white,24840,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,garri white,27734,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,garri white,28892,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,garri white,28838,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,garri white,25818,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,garri white,26939,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,garri white,25279,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,garri yellow,25271,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,garri yellow,25198,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,garri yellow,24050,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,garri yellow,25718,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,garri yellow,27319,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,garri yellow,27894,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,garri yellow,26839,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,garri yellow,26388,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,garri yellow,25425,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,garri yellow,26432,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,rice royal stallion,57819,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,rice royal stallion,60611,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,rice royal stallion,59045,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,rice royal stallion,58209,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,rice royal stallion,64981,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,rice royal stallion,61532,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,rice royal stallion,64295,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,rice royal stallion,59834,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,rice royal stallion,61673,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,rice royal stallion,61524,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,rice mamas pride,64493,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,rice mamas pride,65368,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,rice mamas pride,63186,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,rice mamas pride,64885,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,rice mamas pride,67424,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,rice mamas pride,68166,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,rice mamas pride,68772,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,rice mamas pride,66435,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,rice mamas pride,68776,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,rice mamas pride,68141,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,beans brown,124172,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,beans brown,116344,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,beans brown,117415,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,beans brown,118974,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,beans brown,137737,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,beans brown,133745,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,beans brown,137467,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,beans brown,128695,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,beans brown,128738,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,beans brown,123795,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,beans oloyin,65354,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,beans oloyin,65623,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,beans oloyin,63928,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,beans oloyin,62426,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,beans oloyin,72928,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,beans oloyin,73303,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,beans oloyin,71497,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,beans oloyin,68850,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,beans oloyin,68145,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,beans oloyin,68651,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,melon,333222,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,melon,326635,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,melon,334171,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,melon,338670,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,melon,350211,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,melon,360370,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,melon,343349,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,melon,347763,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,melon,337609,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,melon,348999,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,pepper,107079,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,pepper,104597,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,pepper,102834,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,pepper,104844,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,pepper,113332,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,pepper,113887,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,pepper,113535,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,pepper,109328,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,pepper,106657,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,pepper,109197,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,yam,4347,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,yam,4434,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,yam,4471,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,yam,4347,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,yam,5282,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,yam,5330,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,yam,5309,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,yam,4906,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,yam,4841,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,yam,4957,standard,nairametrics_cached
+2026-11-30,Lagos,Mile 12,fish titus,6859,standard,nairametrics_cached
+2026-11-30,Lagos,Oyingbo,fish titus,7253,standard,nairametrics_cached
+2026-11-30,Lagos,Mushin,fish titus,6765,standard,nairametrics_cached
+2026-11-30,Lagos,Daleko,fish titus,6722,standard,nairametrics_cached
+2026-11-30,Abuja,Wuse,fish titus,7534,standard,nairametrics_cached
+2026-11-30,Abuja,Garki,fish titus,7572,standard,nairametrics_cached
+2026-11-30,Abuja,Utako,fish titus,7737,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Mile 3,fish titus,7725,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Creek Road,fish titus,7392,standard,nairametrics_cached
+2026-11-30,Port Harcourt,Oil Mill,fish titus,7658,standard,nairametrics_cached
